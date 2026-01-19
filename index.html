@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <section>
+        <form id="formData">
+            <label for="amount">Enter total Amount :</label>
+            <input type="number" name="amount" id="useramount">
+            <br /> <br />
+            <label for="tips">Select-Tips :</label>
+            <select name="tips" id="usertips">
+                <option value="Select-Tips">Select-Tips</option>
+                <option value="10">10%</option>
+                <option value="15">15%</option>
+                <option value="20">20%</option>
+                <option value="25">25%</option>
+            </select>
+            <br /> <br />
+            <label for="people">Total-People :</label>
+            <input type="number" name="people" id="userpeople">
+            <br /><br />
+            <button id="btn">Calculate</button>
+            <button id="reset">Reset</button>
+            <span id="show"></span>
+        </form>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
